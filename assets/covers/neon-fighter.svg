@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a1c"/>
+      <stop offset="0.55" stop-color="#0b1533"/>
+      <stop offset="1" stop-color="#160b2b"/>
+    </linearGradient>
+    <linearGradient id="ship" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9ff2ff"/>
+      <stop offset="1" stop-color="#4a7cff"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.28" stroke="#3ad7ff" stroke-width="1">
+    <path d="M0 500H1200M0 560H1200M0 620H1200"/>
+    <path d="M600 630L120 360M600 630L300 360M600 630L480 360M600 630L720 360M600 630L900 360M600 630L1080 360"/>
+  </g>
+  <g fill="none" stroke="#ff6fc8" stroke-width="2" opacity="0.65" filter="url(#glow)">
+    <circle cx="925" cy="180" r="56"/>
+    <path d="M925 112v-30M925 248v30M857 180h-30M993 180h30"/>
+  </g>
+  <g fill="#ff6fc8" opacity="0.9">
+    <circle cx="270" cy="160" r="5"/><circle cx="330" cy="210" r="3"/><circle cx="1010" cy="390" r="4"/>
+  </g>
+  <g transform="translate(600 340)">
+    <path d="M0-120 L54 86 L0 52 L-54 86 Z" fill="url(#ship)" filter="url(#glow)"/>
+    <path d="M0-120 L0 52 M-54 86 L0 52 L54 86" fill="none" stroke="#e9fbff" stroke-width="3" opacity="0.9"/>
+    <circle cx="0" cy="-20" r="13" fill="#ffd76b" filter="url(#glow)"/>
+    <path d="M0 70v74" stroke="#66d9ff" stroke-width="8" filter="url(#glow)" opacity="0.85"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <text x="600" y="104" font-size="72" font-weight="700" fill="#eaf6ff" letter-spacing="14">霓虹战机</text>
+    <text x="600" y="146" font-size="20" fill="#8fd8ff" letter-spacing="6">NEON FIGHTER</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#bcd4f2" text-anchor="middle">
+    <text x="600" y="596">俯视角自动射击 · 25 个技能 · 4 种 Boss · 手机横屏可玩</text>
+  </g>
+</svg>
