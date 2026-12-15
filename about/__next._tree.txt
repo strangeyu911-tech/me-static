@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/1o8to7twwgrqs.css","style"]
-:HL["/_next/static/chunks/3nhtzx3xbqswj.css","style"]
+:HL["/_next/static/chunks/098n6qyfjlrfm.css","style"]
 :HL["/_next/static/chunks/0codzjf0l-yu7.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap","style"]
 :HL["/sites/hrh0410/img/author.jpg","image"]
@@ -20,4 +20,4 @@
 :HL["/sites/hrh0410/img/about/worlds/town/label-game.png","image"]
 :HL["/sites/hrh0410/img/about/worlds/town/label-guitar.png","image"]
 :HL["/sites/hrh0410/img/about/worlds/town/label-music.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"about","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"9NfgrU3qVtAeE4M9kGCUB"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"about","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"MLgKIH9dwVirYBENg3yfM"}
