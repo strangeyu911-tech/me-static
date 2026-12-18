@@ -1,12 +1,6 @@
 1:"$Sreact.fragment"
-2:I[43271,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2ltrneat2bw4-.js","/_next/static/chunks/02wrfb0zq3xb9.js","/_next/static/chunks/0fr_yup3iy0tp.js"],"DetailChrome"]
-3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2ltrneat2bw4-.js","/_next/static/chunks/02wrfb0zq3xb9.js","/_next/static/chunks/0fr_yup3iy0tp.js"],""]
-5:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
-6:"$Sreact.suspense"
-a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
-:HL["/assets/covers/open-design.webp","image"]
-:HL["/_next/static/chunks/2u2_h2fhlsdti.css","style"]
-4:T7f4,<h1>Open Design 网站项目</h1>
+2:I[43271,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3dwkxvfsgp9cp.js","/_next/static/chunks/3ner9k58_oc0f.js","/_next/static/chunks/3yaz5djw_0d9u.js"],"DetailChrome"]
+3:T7f4,<h1>Open Design 网站项目</h1>
 <p>这是一个使用 OpenDesign 平台仅花费 1 元人民币设计开发的网站项目。该项目的 UI 设计达到了极高水准，现决定开源供广大开发者参考学习，以践行开源精神，同时也表达对 OpenDesign 平台的衷心感谢。</p>
 <h2>项目概述</h2>
 <p>本项目展示了如何利用 OpenDesign 平台以极低的成本创建出高质量的 UI 设计作品。通过开源此项目，希望能够帮助更多开发者了解和使用 OpenDesign 工具，同时也为前端设计与开发提供一个可供参考的实例。</p>
@@ -41,29 +35,72 @@ a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
 <h2>许可证</h2>
 <p>MIT License</p>
 <hr>
-9:X
+4:T953,<h1>Open Design Website Project</h1>
+<p>This is a website project that only costs 1 yuan to design and develop using the OpenDesign platform. The UI design of the project has reached a very high level, and it is now decided to open source for the majority of developers to learn from, in order to practice the spirit of open source, but also to express our sincere gratitude to the OpenDesign platform.</p>
+<h2>Project Overview</h2>
+<p>This project demonstrates how the OpenDesign platform can be used to create high-quality UI designs at very low <a href="http://cost.By">cost.By</a> open-sourcing this project, we hope to help more developers understand and use OpenDesign tools, while also providing a reference example for front-end design and development.</p>
+<h2>Project Link</h2>
+<ul>
+<li><strong>Code repository address</strong>：<a href="https://github.com/strangeyu911-tech/OpenDesign-Test">https://github.com/strangeyu911-tech/OpenDesign-Test</a></li>
+<li><strong>Online Experiences page</strong>：<a href="https://strangeyu911-tech.github.io/OpenDesign-Test/">https://strangeyu911-tech.github.io/OpenDesign-Test/</a></li>
+</ul>
+<h2>Page Showcase</h2>
+<h3>Home</h3>
+<p><img src="/assets/projects/open-design/home.webp" alt="Home screenshot"></p>
+<h3>Feature Page</h3>
+<p><img src="/assets/projects/open-design/features.webp" alt="Feature page screenshot"></p>
+<h3>About Page</h3>
+<p><img src="/assets/projects/open-design/about.webp" alt="About page screenshot"></p>
+<h2>Tech Stack</h2>
+<ul>
+<li><strong>Design Tools</strong>：OpenDesign</li>
+<li><strong>Front-end technology</strong>：HTML</li>
+<li><strong>Deployment Platform</strong>：GitHub Pages</li>
+</ul>
+<h2>Open Source Spirit</h2>
+<p>This project follows the spirit of open source and allows developers to:</p>
+<ul>
+<li>Feel free to use, copy and distribute this project code</li>
+<li>Modification and secondary development based on this project</li>
+<li>Use the modified work for commercial or non-commercial purposes</li>
+</ul>
+<p>We hope that through open source sharing, we can promote the common progress of the design and development community.</p>
+<h2>Acknowledgements</h2>
+<p>Special thanks to the OpenDesign platform for providing such powerful and affordable design tools that make it easy for individual developers to create professional-grade UI designs.</p>
+<h2>License</h2>
+<p>MIT License</p>
+<hr>
+b:X
 10:X
 10:C
-0:{"buildId":"0yFEaMWfi6754Xb8ob9EI","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":["$","div",null,{"className":"page-inner","children":[["$","$L3",null,{"href":"/projects/","prefetch":false,"className":"back-link","children":"← 返回作品墙"}],["$","div",null,{"className":"cover","style":{"background":"linear-gradient(135deg,"},"children":["$","img",null,{"className":"cover-img","src":"/assets/covers/open-design.webp","alt":"Open Design UI 设计"}]}],["$","article",null,{"children":[["$","header",null,{"className":"article-header","children":[["$","span",null,{"className":"article-eyebrow","children":"项目"}],["$","h1",null,{"className":"article-title","children":"Open Design UI 设计 — 利用 OpenDesign 平台以极低的…"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["2026"," 年"]}],["$","span",null,{"style":{"opacity":0.3},"children":"·"}],["$","span",null,{"children":"实验"}],["$","span",null,{"style":{"opacity":0.3},"children":"·"}],["$","span",null,{"children":"开源"}]]}]]}],["$","section",null,{"className":"section","children":[["$","h2",null,{"className":"section-title","children":"概述"}],["$","div",null,{"className":"section-body","children":["$","p",null,{"children":"利用 OpenDesign 平台以极低的成本创建出高质量的 UI 设计作品."}]}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"squiggle","aria-hidden":"true","children":["$","svg",null,{"viewBox":"0 0 140 10","width":"140","height":"10","xmlns":"http://www.w3.org/2000/svg","children":["$","path",null,{"d":"M0 5 Q25 0 50 5 Q75 10 100 5 Q125 0 140 5","stroke":"#b4c9a8","strokeWidth":"1.2","fill":"none","filter":"url(#sketch-border)"}]}]}],["$","div",null,{"className":"article-body","dangerouslySetInnerHTML":{"__html":"$4"}}]]}],null,["$","section",null,{"className":"section","children":[["$","h2",null,{"className":"section-title","children":"链接"}],["$","div",null,{"className":"link-row","children":[["$","a",null,{"className":"ext-link","href":"https://strangeyu911-tech.github.io/OpenDesign-Test/","target":"_blank","rel":"noopener noreferrer","children":"GitHub Pages →"}],["$","a",null,{"className":"ext-link","href":"https://github.com/strangeyu911-tech/OpenDesign-Test","target":"_blank","rel":"noopener noreferrer","children":"GitHub 仓库 →"}]]}]]}]]}]]}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2u2_h2fhlsdti.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2ltrneat2bw4-.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/02wrfb0zq3xb9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0fr_yup3iy0tp.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":"$@8","staleTime":"$9","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$La",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],"$Lb"]}],"$Lc",null]}],"isPartial":"$@d","staleTime":"$9","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$9","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$9","varyParams":"$10"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$9","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
-17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
-18:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
-19:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
-1a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+0:{"buildId":"nGMu-xwp5Z50PrAMJvjgu","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"project":{"slug":"openDesign-test","title":"Open Design UI 设计","subtitle":"","desc":"利用 OpenDesign 平台以极低的成本创建出高质量的 UI 设计作品.","tags":["Open Design","实验","网页设计"],"category":"toys","gradient":"linear-gradient(135deg,","coverImage":"/assets/covers/open-design.webp","isExternal":false,"externalUrl":null,"demo":null,"year":"2026","type":"实验","license":"开源","features":[],"techStack":[],"links":[],"gallery":[],"access":"public","robots":"noarchive","canonicalPath":"/projects/openDesign-test","contentHtml":"$3","contentEnHtml":"$4"},"links":{"repo":"https://github.com/strangeyu911-tech/OpenDesign-Test","pages":"https://strangeyu911-tech.github.io/OpenDesign-Test/","detailPath":"/projects/openDesign-test/"}}],["$L5","$L6","$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":"$10"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$b","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+1c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+1d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+1e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/3mbugv35f15fo.css","style"]
 :HL["/_next/static/chunks/1o8to7twwgrqs.css","style"]
 :HL["/_next/static/chunks/2_8ugqcaatmqu.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap","style"]
-7:null
-b:["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]
-c:["$","div",null,{"hidden":true,"children":["$","$L17",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Open Design UI 设计 — Strange 的个人网站"}],["$","meta","1",{"name":"description","content":"利用 OpenDesign 平台以极低的成本创建出高质量的 UI 设计作品."}],["$","meta","2",{"name":"robots","content":"noarchive"}],["$","link","3",{"rel":"canonical","href":"https://me.strangeyu.xyz/projects/openDesign-test/"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","5",{}]]}]}]}]
-e:["$","$1","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","template":["$","$L1a",null,{}]}]]}]
-11:["$","$1","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","template":["$","$L1a",null,{}]}]]}]
-13:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1o8to7twwgrqs.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2_8ugqcaatmqu.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":["$","$L19",null,{"parallelRouterKey":"children","template":["$","$L1a",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]
-9:300
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3mbugv35f15fo.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3dwkxvfsgp9cp.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/3ner9k58_oc0f.js","async":true}]
+8:["$","script","script-2",{"src":"/_next/static/chunks/3yaz5djw_0d9u.js","async":true}]
+9:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+c:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Open Design UI 设计 — Strange 的个人网站"}],["$","meta","1",{"name":"description","content":"利用 OpenDesign 平台以极低的成本创建出高质量的 UI 设计作品."}],["$","meta","2",{"name":"robots","content":"noarchive"}],["$","link","3",{"rel":"canonical","href":"https://me.strangeyu.xyz/projects/openDesign-test/"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1c","5",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}]}]]}]
+11:["$","$1","c",{"children":[null,["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}]}]]}]
+13:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1o8to7twwgrqs.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2_8ugqcaatmqu.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]
+19:null
 16:true
-9:C
+b:300
+b:C
 15:0
 d:"$undefined"
 f:"$undefined"
 12:"$undefined"
 14:"$undefined"
-8:"$undefined"
+a:"$undefined"
