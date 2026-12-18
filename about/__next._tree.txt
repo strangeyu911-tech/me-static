@@ -1,7 +1,6 @@
 :HL["/_next/static/chunks/1o8to7twwgrqs.css","style"]
 :HL["/_next/static/chunks/2_8ugqcaatmqu.css","style"]
 :HL["/_next/static/chunks/0codzjf0l-yu7.css","style"]
-:HL["https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap","style"]
 :HL["/sites/hrh0410/img/author.jpg","image"]
 :HL["/sites/hrh0410/img/works/南方姑娘.jpg","image"]
 :HL["/sites/hrh0410/img/about/worlds/town/farmstead-day.png","image"]
@@ -20,4 +19,4 @@
 :HL["/sites/hrh0410/img/about/worlds/town/label-game.png","image"]
 :HL["/sites/hrh0410/img/about/worlds/town/label-guitar.png","image"]
 :HL["/sites/hrh0410/img/about/worlds/town/label-music.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"about","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"nGMu-xwp5Z50PrAMJvjgu"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"about","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"Nb7yCHAMIo2gwsyPm7ZAo"}
