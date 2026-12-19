@@ -9,6 +9,14 @@
       <stop offset="0" stop-color="#9ff2ff"/>
       <stop offset="1" stop-color="#4a7cff"/>
     </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8ee9ff"/>
+      <stop offset="1" stop-color="#b7a2ff"/>
+    </linearGradient>
+    <linearGradient id="word2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b7a2ff"/>
+      <stop offset="1" stop-color="#ff9fd4"/>
+    </linearGradient>
     <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="12" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -19,24 +27,38 @@
     <path d="M0 500H1200M0 560H1200M0 620H1200"/>
     <path d="M600 630L120 360M600 630L300 360M600 630L480 360M600 630L720 360M600 630L900 360M600 630L1080 360"/>
   </g>
-  <g fill="none" stroke="#ff6fc8" stroke-width="2" opacity="0.65" filter="url(#glow)">
-    <circle cx="925" cy="180" r="56"/>
-    <path d="M925 112v-30M925 248v30M857 180h-30M993 180h30"/>
+
+  <!-- 新版字标 Logo：NEON（O = 能量环 + 准星） / FIGHTER -->
+  <g transform="translate(600 128)">
+    <!-- 四角定位框 -->
+    <g stroke="rgba(130,220,255,.55)" stroke-width="1.6" fill="none">
+      <path d="M-232 -58h-30v30"/><path d="M232 -58h30v30"/>
+      <path d="M-232 92h-30V62"/><path d="M232 92h30V62"/>
+    </g>
+    <g font-family="'Kenney Future',system-ui,-apple-system,'Microsoft YaHei',sans-serif" text-anchor="middle" font-weight="400">
+      <text x="-118" y="34" font-size="76" fill="url(#word)">N</text>
+      <text x="-52"  y="34" font-size="76" fill="url(#word)">E</text>
+      <!-- O = 能量环 -->
+      <g transform="translate(32 -1)">
+        <circle cx="0" cy="0" r="30" fill="none" stroke="url(#word)" stroke-width="5"/>
+        <circle cx="0" cy="0" r="17" fill="none" stroke="#b7a2ff" stroke-width="2.2" opacity=".85" stroke-dasharray="70 24" transform="rotate(-40)"/>
+        <circle cx="0" cy="0" r="6" fill="#8ee9ff" opacity=".95"/>
+        <path d="M0 -40v11M0 29v11M-40 0h11M29 0h11" stroke="#8ee9ff" stroke-width="2.4"/>
+      </g>
+      <text x="130" y="34" font-size="76" fill="url(#word)">N</text>
+      <text x="0" y="92" font-size="27" letter-spacing="16" fill="url(#word2)">FIGHTER</text>
+    </g>
   </g>
-  <g fill="#ff6fc8" opacity="0.9">
-    <circle cx="270" cy="160" r="5"/><circle cx="330" cy="210" r="3"/><circle cx="1010" cy="390" r="4"/>
-  </g>
-  <g transform="translate(600 340)">
+
+  <!-- 战机剪影（沿用原封面） -->
+  <g transform="translate(600 360)">
     <path d="M0-120 L54 86 L0 52 L-54 86 Z" fill="url(#ship)" filter="url(#glow)"/>
     <path d="M0-120 L0 52 M-54 86 L0 52 L54 86" fill="none" stroke="#e9fbff" stroke-width="3" opacity="0.9"/>
     <circle cx="0" cy="-20" r="13" fill="#ffd76b" filter="url(#glow)"/>
     <path d="M0 70v74" stroke="#66d9ff" stroke-width="8" filter="url(#glow)" opacity="0.85"/>
   </g>
-  <g font-family="system-ui, -apple-system, 'Microsoft YaHei', sans-serif" text-anchor="middle">
-    <text x="600" y="104" font-size="72" font-weight="700" fill="#eaf6ff" letter-spacing="14">霓虹战机</text>
-    <text x="600" y="146" font-size="20" fill="#8fd8ff" letter-spacing="6">NEON FIGHTER</text>
-  </g>
+
   <g font-family="system-ui, sans-serif" font-size="18" fill="#bcd4f2" text-anchor="middle">
-    <text x="600" y="596">俯视角自动射击 · 25 个技能 · 4 种 Boss · 手机横屏可玩</text>
+    <text x="600" y="596">俯视角自动射击 · 三选一升级 · 4 种 Boss · 手机横屏可玩</text>
   </g>
 </svg>
